@@ -1,0 +1,93 @@
+{
+  "job_id": "a5856ba1-836d-416d-ac53-b42717779812",
+  "filename": "web_scraping.json",
+  "timestamp": "2025-10-29T23:41:24.517563",
+  "company": "Unknown Company",
+  "ticker": "UNKNOWN",
+  "revenue": "\u20b90 Cr",
+  "change": "+10.5%",
+  "sentiment": "Bullish",
+  "ai_prediction": "HOLD",
+  "confidence": 69,
+  "extracted_data": {
+    "company": "Unknown Company",
+    "ticker": "UNKNOWN",
+    "revenue": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "profit": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "growth": "+10.5%",
+    "financials": {}
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 0,
+    "profit_cr": 0,
+    "growth_rate": 10.5,
+    "profit_margin": 0.0,
+    "revenue_quality": "Micro Cap",
+    "growth_quality": "Good Growth",
+    "growth_trend": "Upward",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Poor",
+    "health_score": 30,
+    "investment_grade": "B - Poor",
+    "risk_level": "High Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Bullish",
+    "score": 0.71,
+    "confidence": 70,
+    "positive_factors": [
+      "Punjab National Bank Brokerage/Research Reports, analyst Research Reports\nMarkets\nAlerts\nF&O\nMF\nReports\nScreeners\nSubscribe\nSuperstars\nPortfolio\nWatchlist\nInsider Trades\nResults\nData Downloader\nEvents Calendar\nWhat's New\nExplore\nFAQs\nAll Features\nWidgets\nMore\nSearch stocks\nIND\nUSA\nIND\nIND\n\u00d7CloseINDUSAStocksFutures & OptionsMutual FundsNewsFundamentalsReportsCorporate ActionsAlertsShareholding\nMARKETS\nSECTOR : BANKING AND FINANCE\nINDUSTRY : BANKS\nPUNJAB NATIONAL BANK\nPunjab National Bank\nNSE: PNB\n|\nBSE: 532461\nStrong Performer\nDownload real time\n121",
+      "The consensus estimate represents an upside of 10",
+      "Reco\n- This broker has upgraded this stock from it's previous report"
+    ],
+    "negative_factors": [
+      "Punjab National Bank Brokerage/Research Reports, analyst Research Reports\nMarkets\nAlerts\nF&O\nMF\nReports\nScreeners\nSubscribe\nSuperstars\nPortfolio\nWatchlist\nInsider Trades\nResults\nData Downloader\nEvents Calendar\nWhat's New\nExplore\nFAQs\nAll Features\nWidgets\nMore\nSearch stocks\nIND\nUSA\nIND\nIND\n\u00d7CloseINDUSAStocksFutures & OptionsMutual FundsNewsFundamentalsReportsCorporate ActionsAlertsShareholding\nMARKETS\nSECTOR : BANKING AND FINANCE\nINDUSTRY : BANKS\nPUNJAB NATIONAL BANK\nPunjab National Bank\nNSE: PNB\n|\nBSE: 532461\nStrong Performer\nDownload real time\n121",
+      "Reco\n- This broker has downgraded this stock from it's previous report",
+      "- Buy->Hold)\nTarget\n- Broker has maintained previous recommendation but reduced share price target"
+    ]
+  },
+  "prediction_details": {
+    "prediction": "HOLD",
+    "confidence": 69,
+    "reasons": [
+      "Weak fundamentals (Score: 30/100)",
+      "Technical signal: Strong Buy",
+      "Positive market sentiment",
+      "Positive growth (10.5%)"
+    ],
+    "action_color": "green",
+    "recommendation": "Good investment opportunity. Consider holding position.",
+    "breakdown": {
+      "fundamental_score": 30,
+      "technical_score": 100,
+      "sentiment_score": 70,
+      "overall_grade": "B - Poor"
+    }
+  }
+}

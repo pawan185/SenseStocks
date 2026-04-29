@@ -1,0 +1,103 @@
+{
+  "job_id": "d8d3ae2e-1883-4171-83f6-7779d8cdc6e3",
+  "filename": "infoysys.pdf",
+  "timestamp": "2025-11-29T11:09:15.170465",
+  "company": "TO ALL STOCK EXCHANGES  \n \nBSE LIMITED  \nNATIONAL STOCK EXCHANGE OF INDIA LIMITED",
+  "ticker": "Revenues",
+  "revenue": "\u20b9 867.69 Cr",
+  "change": "+21.0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "HOLD",
+  "confidence": 100,
+  "extracted_data": {
+    "company": "TO ALL STOCK EXCHANGES  \n \nBSE LIMITED  \nNATIONAL STOCK EXCHANGE OF INDIA LIMITED",
+    "ticker": "Revenues",
+    "revenue": {
+      "value": 867.69,
+      "unit": "Cr",
+      "formatted": "\u20b9 867.69 Cr"
+    },
+    "profit": {
+      "value": 143.0,
+      "unit": "Cr",
+      "formatted": "\u20b9 143.00 Cr"
+    },
+    "growth": "+21.0%",
+    "financials": {
+      "expenses": 0,
+      "assets": 1603.8,
+      "liabilities": 566.36
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 867.69,
+    "profit_cr": 143.0,
+    "growth_rate": 21.0,
+    "profit_margin": 16.48,
+    "revenue_quality": "Small Cap",
+    "growth_quality": "Exceptional Growth",
+    "growth_trend": "Strong Upward",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Excellent",
+    "health_score": 85,
+    "investment_grade": "AAA - Excellent",
+    "risk_level": "Low Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.5,
+    "confidence": 50,
+    "positive_factors": [
+      "Declared an interim dividend of \u20b9 23/- per equity share, fixed October 27, 2025  as a record date \nand November 7, 2025  as a payout date",
+      "The grants made under the 2015 Plan would vest equally over a period of three to four years and \nthe grants made under the 2019 Plan would vest over a period of three years subject to the \nCompany\u2019s achievement of performance parameters as defined in the 2019 Plan",
+      "This i s for yo ur information and records"
+    ],
+    "negative_factors": [
+      "A\npproved incorporation of a step down wholly owned subsidiary in Egypt as a wholly owned\nsubsidiary of Infosys Singapore Pte Ltd",
+      "5% -                        -                        Net Profit (before non-controlling interests)\nNet Profit (after non-controlling interests)\nBasic EPS ($)\nDiluted EPS ($)\nDividend Per Share ($)(2)(3)Income tax expenseRevenues\nCost of sales\nGross Profit\nOperating Expenses:\n Selling and marketing expenses \n Administrative expenses \nTotal Operating Expenses\nOperating Profit\nOperating Margin %\nOther Income, net(1)\nProfit before income taxes\n \n \nConsolidated statement of Comprehensive Income for six months  ended,  \n(Extracted from IFRS Financial Statement)  \nIn US $ million, except per equity share data  \nParticulars Sep 30, 2025 Sep 30, 2024 Growth % \n10,018                 9,608                    4",
+      "5%Operating Profit\nOperating Margin %\nOther Income, net(1)\nProfit before income taxes\nIncome tax expense\nNet Profit (before non-controlling interests)\nNet Profit (after non-controlling interests)\nBasic EPS ($)\nDiluted EPS ($)\nDividend Per Share ($)(2)(3)Total Operating ExpensesRevenues\nCost of sales\nGross Profit\nOperating Expenses:\nSelling and marketing expenses\nAdministrative expenses\n \n(1) Other income is net of Finance Cost  \n(2) USD/INR exchange rate of 88"
+    ],
+    "method": "keyword",
+    "polarity": 0.03225806451612903
+  },
+  "prediction_details": {
+    "prediction": "HOLD",
+    "confidence": 100,
+    "reasons": [
+      "ML Prediction: HOLD (100% confidence)",
+      "Rule-based: HOLD (84% confidence)",
+      "\u2713 Models agree",
+      "Strong fundamentals (Score: 85/100)",
+      "Technical signal: Strong Buy"
+    ],
+    "action_color": "green",
+    "recommendation": "Strong HOLD signal. Strongly consider holding or accumulating. Both ML and rule-based models agree, increasing confidence.",
+    "breakdown": {
+      "fundamental_score": 85,
+      "technical_score": 100,
+      "sentiment_score": 50,
+      "overall_grade": "AAA - Excellent",
+      "ml_confidence": 100,
+      "predictions_agree": true
+    },
+    "prediction_method": "hybrid"
+  }
+}

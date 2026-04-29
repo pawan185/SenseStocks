@@ -1,0 +1,50 @@
+{
+  "job_id": "ed198394-714e-471e-a0e0-fe40c89d5a51",
+  "filename": "IB INFOTECH Enterprises Limited.pdf",
+  "timestamp": "2025-10-28T23:51:44.964009",
+  "company": "Rel",
+  "ticker": "RELIANCE",
+  "revenue": "\u20b90 Cr",
+  "change": "+0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "NOT HOLD",
+  "confidence": 35,
+  "extracted_data": {
+    "company": "Rel",
+    "ticker": "RELIANCE",
+    "revenue": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "profit": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "growth": "+0%",
+    "financials": {}
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.5,
+    "confidence": 50,
+    "positive_factors": [
+      "IB INFOTECH ENTERPRISES LIMITED \nReg",
+      ": IB Infotech Enterprises Limited \u2013 Scrip Code \u2013 519463 \n \nPursuant to Regulation 30 and 33 of the Securities and Exchange Board of India (Listing Obligation \nand Disclosure Requirements) Regulations, 2015, the Board of Directors of the Company at their \nmeeting held on October 28, 2025 has approved the Unaudited Financial Results for the quarter \nand half year ended September 30, 2025",
+      "Thanking you, \nYours faithfully, \nFor IB Infotech Enterprises Limited \n \nJasmine Parekh \nDirector \n\nIB INFOTECH ENTERPRISES LIMITED\nCIN:L30006MH 1987PLC045529\nRegistered Oflice : 428, Kailash Plaa, Vallabb Baug hne, GhatkoPlr(E), Mumbai'400075"
+    ],
+    "negative_factors": [
+      "32 ProliU(Loss) before Tax (V-VI) 36",
+      "t2Profit / (Loss) for the period from continuing 27",
+      "Tax exoenscs of discontinBed ooerations\nxIIProfit / (Loss) for the period from discontinuing\nopcrations (after tax) (X-XD\nt 12"
+    ]
+  },
+  "prediction_details": {
+    "prediction": "NOT HOLD",
+    "confidence": 35,
+    "reasons": [],
+    "action_color": "red",
+    "recommendation": "Weak fundamentals. Consider exiting position."
+  }
+}

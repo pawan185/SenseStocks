@@ -1,0 +1,85 @@
+{
+  "company": "the name you can BANK",
+  "ticker": "PNB",
+  "sources": 1,
+  "source_types": [
+    "pnb.pdf"
+  ],
+  "extracted_data": {
+    "revenue": {
+      "value": 1.0,
+      "unit": "Cr",
+      "formatted": "\u20b9 1.00 Cr"
+    },
+    "profit": {
+      "value": 1.0,
+      "unit": "Cr",
+      "formatted": "\u20b9 1.00 Cr"
+    },
+    "growth": "+0.00%",
+    "financials": {
+      "expenses": 0,
+      "assets": 1.0,
+      "liabilities": 0
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 1.0,
+    "profit_cr": 1.0,
+    "growth_rate": 0.0,
+    "profit_margin": 100.0,
+    "revenue_quality": "Micro Cap",
+    "growth_quality": "Slow Growth",
+    "growth_trend": "Stable",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Average",
+    "health_score": 60,
+    "investment_grade": "BBB - Average",
+    "risk_level": "Medium Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "confidence": 50,
+    "sources_analyzed": 1
+  },
+  "prediction_details": {
+    "prediction": "NOT HOLD",
+    "confidence": 64,
+    "reasons": [
+      "Fundamental Score: 60/100 from 1 sources",
+      "Technical Signal: Strong Buy"
+    ],
+    "recommendation": "Weak investment opportunity based on 1 sources",
+    "breakdown": {
+      "fundamental_score": 60,
+      "technical_score": 100,
+      "sentiment_score": 50,
+      "overall_grade": "BBB - Average"
+    }
+  },
+  "revenue": "\u20b9 1.00 Cr",
+  "change": "+0.00%",
+  "sentiment": "Neutral",
+  "ai_prediction": "NOT HOLD",
+  "confidence": 64,
+  "timestamp": "2025-10-30T00:37:18.855449",
+  "filename": "Merged from 1 sources"
+}

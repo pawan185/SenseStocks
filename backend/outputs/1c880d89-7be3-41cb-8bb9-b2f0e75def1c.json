@@ -1,0 +1,96 @@
+{
+  "job_id": "1c880d89-7be3-41cb-8bb9-b2f0e75def1c",
+  "filename": "sbi.pdf",
+  "timestamp": "2025-10-30T00:40:37.245626",
+  "company": "BSE Limited",
+  "ticker": "500112",
+  "revenue": "\u20b9 1.00 Cr",
+  "change": "+0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "NOT HOLD",
+  "confidence": 64,
+  "extracted_data": {
+    "company": "BSE Limited",
+    "ticker": "500112",
+    "revenue": {
+      "value": 1.0,
+      "unit": "Cr",
+      "formatted": "\u20b9 1.00 Cr"
+    },
+    "profit": {
+      "value": 12.0,
+      "unit": "Cr",
+      "formatted": "\u20b9 12.00 Cr"
+    },
+    "growth": "+0%",
+    "financials": {
+      "expenses": 0,
+      "assets": 7.0,
+      "liabilities": 0
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 1.0,
+    "profit_cr": 12.0,
+    "growth_rate": 0.0,
+    "profit_margin": 1200.0,
+    "revenue_quality": "Micro Cap",
+    "growth_quality": "Slow Growth",
+    "growth_trend": "Stable",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Average",
+    "health_score": 60,
+    "investment_grade": "BBB - Average",
+    "risk_level": "Medium Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.5,
+    "confidence": 50,
+    "positive_factors": [
+      "16\nitem tax\nNET PROFIT/ (LOSS) FOR THE PERIOD (12)+(13) 19,160",
+      "505 47\nty lnterest 919 91 779 00 769 40 2,961 292\n3\n4\n5\n6\n7\n81\nAFTER MINORITY INTEREST PROFIT/ 19",
+      "34\n892 46 892 46 892 46 Paid-up equity share capital (race value ol (1/- each) 892 46 892 46 892 46 892 46 892 46\nReserves excluding revaluation reseryes 4,12,914 04 4,58,788 68\nAnalytical ratios\n(i)Percentage of sharcs held by Govemment ot lndia 5692% 56 92yo 5692% 56 92Vo 56 92yo 56 92yo 56 92yo 5692%\nCapital adequacy ratio (Basel lll) 14 63% 14"
+    ],
+    "negative_factors": [
+      "16\nitem tax\nNET PROFIT/ (LOSS) FOR THE PERIOD (12)+(13) 19,160",
+      "30\nProliULoss) ,rom Ordinary Activities betore Tax 25,785",
+      "348 14\nAdd / Less: Extraordinary Profiu (Loss)\nNet Profru (Loss) befoE share in profit of associales and minority interest 19"
+    ]
+  },
+  "prediction_details": {
+    "prediction": "NOT HOLD",
+    "confidence": 64,
+    "reasons": [
+      "Good fundamentals (Score: 60/100)",
+      "Technical signal: Strong Buy",
+      "Neutral market sentiment"
+    ],
+    "action_color": "red",
+    "recommendation": "Weak indicators. Consider avoiding or exiting.",
+    "breakdown": {
+      "fundamental_score": 60,
+      "technical_score": 100,
+      "sentiment_score": 50,
+      "overall_grade": "BBB - Average"
+    }
+  }
+}

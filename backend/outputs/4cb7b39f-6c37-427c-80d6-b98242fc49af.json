@@ -1,0 +1,106 @@
+{
+  "job_id": "4cb7b39f-6c37-427c-80d6-b98242fc49af",
+  "filename": "pnb.pdf",
+  "timestamp": "2025-11-28T00:41:36.043817",
+  "company": "the name you can BANK",
+  "ticker": "PNB",
+  "revenue": "\u20b9 148.43 Cr",
+  "change": "+0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "HOLD",
+  "confidence": 100,
+  "extracted_data": {
+    "company": "the name you can BANK",
+    "ticker": "PNB",
+    "revenue": {
+      "value": 148.43,
+      "unit": "Cr",
+      "formatted": "\u20b9 148.43 Cr"
+    },
+    "profit": {
+      "value": 551.09,
+      "unit": "Cr",
+      "formatted": "\u20b9 551.09 Cr"
+    },
+    "growth": "+0%",
+    "financials": {
+      "expenses": 0,
+      "assets": 1.0,
+      "liabilities": 0
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 148.43,
+    "profit_cr": 551.09,
+    "growth_rate": 0.0,
+    "profit_margin": 371.28,
+    "revenue_quality": "Small Cap",
+    "growth_quality": "Slow Growth",
+    "growth_trend": "Stable",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Good",
+    "health_score": 70,
+    "investment_grade": "A - Good",
+    "risk_level": "Medium Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.83,
+    "confidence": 75,
+    "positive_factors": [
+      "the name you can BANK upon",
+      "You are requested to take the above on record",
+      "the name you can BANK upon"
+    ],
+    "negative_factors": [
+      "1 Particulars\nlilBterest Earned (a+b+c+d\nmr t / discount on advances / bills\nb) Income on Investments\n:c) Interest on Balances with RBI & other inter bank funds\n\u2019d) Others\ni\u2013R)ther Mi\nT\nn=eTEm)&:i\ne\n;) Ea)joyees m\n-b)--6ther ODeratlm=;\nHTOTAL EXPENDITURE (3+4)\n(excluding provisions & contingencies)\n)\nr lcies\nof which provisions for Non Performing Assets\ntTxceptional items\nr e tax (C-D-E)ma ExDenses\ne\nr\ne\nm in Profit / (Loss) of associates\nmroritv Interest\nmt Profit / (Loss) after minority interest (J+K",
+      "L:\n1 ip equity Share Capital (Face value Rs3/-each:\ni'nerves excluding revaluation reserves\nas per Balance sheet of previous year)\nr\nSharemio\nal;Gmaqua;anTIEel-111 (%:\n\u2019a) CET 1 Ratio (%:\nb) Additional Tier 1 Ratio (%\nEarnings per Share (EPS) not annualized (in Rs\n'a) Basic and diluted EPS before extraordinary items\ni) mmFLi=traordtnarv items\niv) Np\u00aeFMa\na) Amount of Gross NPAs\nb) Amount G-\n(c) % of Gross NPAs\n'd) % of Net NPAs\nTv) RetuM=&;;i;RiiFsm\n\u2019vi) Net Worth\n'vii) Out=niTam) shares (Quanti\n\u2019;iii) Capital redemption reserve/de=edemption reserve\nix) Debt-equity ratio (Borrowings/Net Worth'\n\u2019x) Total Debts to Total Assets (Borrowinqs\u00a3Tota",
+      "1,Bank\u2019s shareholding in the said company has reduced from 23% inProportion of\nOwnership (%)\nas at 30"
+    ],
+    "method": "hybrid",
+    "polarity": -0.07,
+    "finbert_sentiment": "Neutral",
+    "keyword_sentiment": "Bearish",
+    "models_agree": false
+  },
+  "prediction_details": {
+    "prediction": "HOLD",
+    "confidence": 100,
+    "reasons": [
+      "ML Prediction: HOLD (100% confidence)",
+      "Rule-based: HOLD (68% confidence)",
+      "\u2713 Models agree",
+      "Good fundamentals (Score: 70/100)",
+      "Technical signal: Strong Buy"
+    ],
+    "action_color": "green",
+    "recommendation": "Strong HOLD signal. Strongly consider holding or accumulating. Both ML and rule-based models agree, increasing confidence.",
+    "breakdown": {
+      "fundamental_score": 70,
+      "technical_score": 100,
+      "sentiment_score": 75,
+      "overall_grade": "A - Good",
+      "ml_confidence": 100,
+      "predictions_agree": true
+    },
+    "prediction_method": "hybrid"
+  }
+}

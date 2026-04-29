@@ -1,0 +1,48 @@
+{
+  "job_id": "67c533c7-eff8-4b79-bc3d-f0cdabc79722",
+  "filename": "angelone result.pdf",
+  "timestamp": "2025-10-29T00:16:21.656039",
+  "company": "Classified as Public Angel One Limited",
+  "ticker": "BSE:543235",
+  "revenue": "\u20b90 Cr",
+  "change": "+0%",
+  "sentiment": "Bullish",
+  "ai_prediction": "NOT HOLD",
+  "confidence": 45,
+  "extracted_data": {
+    "company": "Classified as Public Angel One Limited",
+    "ticker": "BSE:543235",
+    "revenue": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "profit": {
+      "value": 0,
+      "unit": "Cr",
+      "formatted": "\u20b90 Cr"
+    },
+    "growth": "+0%",
+    "financials": {}
+  },
+  "sentiment_analysis": {
+    "sentiment": "Bullish",
+    "score": 1.0,
+    "confidence": 100,
+    "positive_factors": [
+      "T: (022) 4000 3600  \nF: (022) 4000 3609  \nE: support@angelone",
+      ", have inter alia, approved and taken on record:  \n \nFinancial Results:  \nUnaudited Standalone and Consolidated \ufb01nancial results of the Company including \nStatement of Assets and Liabilities and Statement of Cash Flows and  Limited Review \nReport by the Auditors for the quarter and half year ended September  30, 2025 ; \n \nThe results along with the Limited Review Report thereon duly signed by the Auditors of the \nCompany is enclosed herewith as Annexure -1",
+      "Approval for Setting  up of a Business  Unit  in GIFT City :  \nThis disclosure is provided for information purpose only"
+    ],
+    "negative_factors": []
+  },
+  "prediction_details": {
+    "prediction": "NOT HOLD",
+    "confidence": 45,
+    "reasons": [
+      "Bullish market sentiment"
+    ],
+    "action_color": "red",
+    "recommendation": "Mixed signals. Monitor closely before action."
+  }
+}

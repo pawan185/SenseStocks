@@ -1,0 +1,96 @@
+{
+  "job_id": "7ffada6b-739f-4e1c-86d0-a3bd8869f7e7",
+  "filename": "pnb.pdf",
+  "timestamp": "2025-10-30T00:47:59.309263",
+  "company": "the name you can BANK",
+  "ticker": "PNB",
+  "revenue": "\u20b9 148.43 Cr",
+  "change": "+0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "HOLD",
+  "confidence": 68,
+  "extracted_data": {
+    "company": "the name you can BANK",
+    "ticker": "PNB",
+    "revenue": {
+      "value": 148.43,
+      "unit": "Cr",
+      "formatted": "\u20b9 148.43 Cr"
+    },
+    "profit": {
+      "value": 551.09,
+      "unit": "Cr",
+      "formatted": "\u20b9 551.09 Cr"
+    },
+    "growth": "+0%",
+    "financials": {
+      "expenses": 0,
+      "assets": 1.0,
+      "liabilities": 0
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 148.43,
+    "profit_cr": 551.09,
+    "growth_rate": 0.0,
+    "profit_margin": 371.28,
+    "revenue_quality": "Small Cap",
+    "growth_quality": "Slow Growth",
+    "growth_trend": "Stable",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Good",
+    "health_score": 70,
+    "investment_grade": "A - Good",
+    "risk_level": "Medium Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.5,
+    "confidence": 50,
+    "positive_factors": [
+      "the name you can BANK upon",
+      "You are requested to take the above on record",
+      "the name you can BANK upon"
+    ],
+    "negative_factors": [
+      "1 Particulars\nlilBterest Earned (a+b+c+d\nmr t / discount on advances / bills\nb) Income on Investments\n:c) Interest on Balances with RBI & other inter bank funds\n\u2019d) Others\ni\u2013R)ther Mi\nT\nn=eTEm)&:i\ne\n;) Ea)joyees m\n-b)--6ther ODeratlm=;\nHTOTAL EXPENDITURE (3+4)\n(excluding provisions & contingencies)\n)\nr lcies\nof which provisions for Non Performing Assets\ntTxceptional items\nr e tax (C-D-E)ma ExDenses\ne\nr\ne\nm in Profit / (Loss) of associates\nmroritv Interest\nmt Profit / (Loss) after minority interest (J+K",
+      "1,Bank\u2019s shareholding in the said company has reduced from 23% inProportion of\nOwnership (%)\nas at 30",
+      "0, at higher than prescribed rate of 5%/10%, a$\nper Bank\u2019s policy based on the evaluation of risk and stress in these sectors, in terms of RE41\nMaster Circular dated April 01, 2025 regarding Prudential norms on Income RecognitioN,\nAsset Classification and Provisioning pertaining to Advances\n16"
+    ]
+  },
+  "prediction_details": {
+    "prediction": "HOLD",
+    "confidence": 68,
+    "reasons": [
+      "Good fundamentals (Score: 70/100)",
+      "Technical signal: Strong Buy",
+      "Neutral market sentiment"
+    ],
+    "action_color": "green",
+    "recommendation": "Good investment opportunity. Consider holding position.",
+    "breakdown": {
+      "fundamental_score": 70,
+      "technical_score": 100,
+      "sentiment_score": 50,
+      "overall_grade": "A - Good"
+    }
+  }
+}

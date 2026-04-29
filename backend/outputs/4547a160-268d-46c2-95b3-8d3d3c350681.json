@@ -1,0 +1,106 @@
+{
+  "job_id": "4547a160-268d-46c2-95b3-8d3d3c350681",
+  "filename": "Hcl.pdf",
+  "timestamp": "2025-11-29T11:05:11.129447",
+  "company": "HCL Technologies Ltd",
+  "ticker": "532281",
+  "revenue": "\u20b9 323.57 Cr",
+  "change": "+0%",
+  "sentiment": "Neutral",
+  "ai_prediction": "HOLD",
+  "confidence": 72,
+  "extracted_data": {
+    "company": "HCL Technologies Ltd",
+    "ticker": "532281",
+    "revenue": {
+      "value": 323.57,
+      "unit": "Cr",
+      "formatted": "\u20b9 323.57 Cr"
+    },
+    "profit": {
+      "value": 42.36,
+      "unit": "Cr",
+      "formatted": "\u20b9 42.36 Cr"
+    },
+    "growth": "+0%",
+    "financials": {
+      "expenses": 266.55,
+      "assets": 0,
+      "liabilities": 373.02
+    }
+  },
+  "fundamental_analysis": {
+    "revenue_cr": 323.57,
+    "profit_cr": 42.36,
+    "growth_rate": 0.0,
+    "profit_margin": 13.09,
+    "revenue_quality": "Small Cap",
+    "growth_quality": "Slow Growth",
+    "growth_trend": "Stable",
+    "eps": 0,
+    "pe_ratio": 0,
+    "book_value": 0,
+    "market_cap": "N/A",
+    "financial_health": "Average",
+    "health_score": 60,
+    "investment_grade": "BBB - Average",
+    "risk_level": "Medium Risk"
+  },
+  "technical_analysis": {
+    "price_trend": "Uptrend",
+    "trend_strength": "Very Strong",
+    "volume_trend": "Stable",
+    "chart_pattern": "Ascending Pattern (Bullish)",
+    "pattern_confidence": 90,
+    "momentum": 15.0,
+    "momentum_signal": "Strong Bullish",
+    "support_level": 100,
+    "resistance_level": 115,
+    "short_term_trend": "Bullish",
+    "long_term_trend": "Bullish",
+    "technical_score": 100,
+    "technical_signal": "Strong Buy"
+  },
+  "sentiment_analysis": {
+    "sentiment": "Neutral",
+    "score": 0.8,
+    "confidence": 88,
+    "positive_factors": [
+      "3A, Sector 126, NOIDA \u2013 201304, UP, India  \nt: +91 120 4306000   Corporate Identity Number:  L74140DL1991 PLC046369  \nRegistered Office:    \n806 Siddharth, 96, Nehru Place, New Delhi -110009, India  \n \n \n \nOctober 13 , 2025  \n \nThe General Manager  \nBSE Limited  \nCorporate Relationship Department  \nPhiroze Jeejeebhoy Towers  \nDalal Street  \nMumbai - 400 001  \n \n \nBSE Scrip Code: 532281  The Manager  \nNational Stock Exchange of India Limited  \nListing Department  \nExchange Plaza  \n5th Floor, Plot No",
+      "The Record date for the payment of the aforesaid interim dividend shall be October 17 , 2025 , and \nthe payment date of the said interim dividend shall be October 2 8, 2025",
+      "com \nConsolidated Statement of Financial Results of HCL Technologies Limited as per Ind AS: \nThree months ended Six months ended \nParticulars 30 September 30June 30 September 30 September 30 September \n2025 2025 2024 2025 2024 \n(Unaudited) (Unaudited) (Unaudited) (Unaudited) (Unaudited) \nI Revenue \nRevenue from operations 31,942 30,349 28,862 62,291 56,919 \nOther income 415 456 456 871 1,559 \nTotal income 32,357 30,805 29,318 63,162 58,478 \nII Expenses \nPurchase of stock-in-trade 628 527 480 1,155 884 \nOUinges in inventories of stock-in-trade (8) (19) (14) (27) 11 \nEmployee benefits expense 18,301 17,598 16,523 35,899 32,933 \nOutsourcing costs 4,475 4,138 3,748 8,613 7,289 \nFinance costs 215 209 131 424 322 \nDepreciation and amortization expense 1,043 1,093 1,007 2,136 2,005 \nOther expenses 2,001 2,070 1,756 4,071 3,640 \nTotal expenses 26,655 25,616 23,631 52,271 47,084 \nIII Profit before tax 5,702 5,189 5,687 10,891 11,394 \nIV Tax expense \nCurrent tax 1,389 1,281 1,191 2,670 2,443 \nDeferred tax charge 77 64 259 141 455 \nTotal tax expense 1,466 1,345 1,450 2,811 2,898 \nV Profit for the period/ year 4,236 3,844 4,237 8,080 8,496 \nVI Other comprehensive income (loss) \n(A) (i) Items that will not be reclassified to statement of profit and loss (36) 4 (47) (32) (51) \n(ii) Income tax relating to items that will not be reclassified to statement 10 2 37 12 37 \nof profit and loss \n(B) (i) Items that will be reclassified to statement of profit and loss 812 1,140 452 1,952 469 \n(ii) Income tax relating to items that will be reclassified to statement of 160 67 114 227 72 \nprofit and loss \nTotal other comprehensive income (loss), net of tax 946 1,213 556 2,159 527 \nVII Total comprehensive income for the period/ year 5,182 5,057 4,793 10,239 9,023 \nProfit (loss) for the period/ year attributable to \nOwners of the Company 4,235 3,843 4,235 8,078 8,492 \nNon-controlling interest 1 1 2 2 4 \n4,236 3,844 4,237 8,080 8,496 \nOther comprehensive income (loss) for the period/ year attributable to \nOwners of the Company 945 1,212 556 2,157 527 \nNon-controlling interest 1 1 - 2 -\n946 1,213 556 2,159 527 \nTotal comprehensive income (loss) for the period/ year attributable to \nOwners of the Company 5,180 5,055 4,791 10,235 9,019 \nNon-controlling interest 2 2 2 4 4 \n5,182 5,057 4,793 10,239 9,023 \nPaid-up equity share capital (Face value 12 each) 543 543 543 543 543 \nOther equity attributable to owners of the Company \nEarnings per equity share of 12 each \nBasic (in l) 15"
+    ],
+    "negative_factors": [
+      "com \nConsolidated Statement of Financial Results of HCL Technologies Limited as per Ind AS: \nThree months ended Six months ended \nParticulars 30 September 30June 30 September 30 September 30 September \n2025 2025 2024 2025 2024 \n(Unaudited) (Unaudited) (Unaudited) (Unaudited) (Unaudited) \nI Revenue \nRevenue from operations 31,942 30,349 28,862 62,291 56,919 \nOther income 415 456 456 871 1,559 \nTotal income 32,357 30,805 29,318 63,162 58,478 \nII Expenses \nPurchase of stock-in-trade 628 527 480 1,155 884 \nOUinges in inventories of stock-in-trade (8) (19) (14) (27) 11 \nEmployee benefits expense 18,301 17,598 16,523 35,899 32,933 \nOutsourcing costs 4,475 4,138 3,748 8,613 7,289 \nFinance costs 215 209 131 424 322 \nDepreciation and amortization expense 1,043 1,093 1,007 2,136 2,005 \nOther expenses 2,001 2,070 1,756 4,071 3,640 \nTotal expenses 26,655 25,616 23,631 52,271 47,084 \nIII Profit before tax 5,702 5,189 5,687 10,891 11,394 \nIV Tax expense \nCurrent tax 1,389 1,281 1,191 2,670 2,443 \nDeferred tax charge 77 64 259 141 455 \nTotal tax expense 1,466 1,345 1,450 2,811 2,898 \nV Profit for the period/ year 4,236 3,844 4,237 8,080 8,496 \nVI Other comprehensive income (loss) \n(A) (i) Items that will not be reclassified to statement of profit and loss (36) 4 (47) (32) (51) \n(ii) Income tax relating to items that will not be reclassified to statement 10 2 37 12 37 \nof profit and loss \n(B) (i) Items that will be reclassified to statement of profit and loss 812 1,140 452 1,952 469 \n(ii) Income tax relating to items that will be reclassified to statement of 160 67 114 227 72 \nprofit and loss \nTotal other comprehensive income (loss), net of tax 946 1,213 556 2,159 527 \nVII Total comprehensive income for the period/ year 5,182 5,057 4,793 10,239 9,023 \nProfit (loss) for the period/ year attributable to \nOwners of the Company 4,235 3,843 4,235 8,078 8,492 \nNon-controlling interest 1 1 2 2 4 \n4,236 3,844 4,237 8,080 8,496 \nOther comprehensive income (loss) for the period/ year attributable to \nOwners of the Company 945 1,212 556 2,157 527 \nNon-controlling interest 1 1 - 2 -\n946 1,213 556 2,159 527 \nTotal comprehensive income (loss) for the period/ year attributable to \nOwners of the Company 5,180 5,055 4,791 10,235 9,019 \nNon-controlling interest 2 2 2 4 4 \n5,182 5,057 4,793 10,239 9,023 \nPaid-up equity share capital (Face value 12 each) 543 543 543 543 543 \nOther equity attributable to owners of the Company \nEarnings per equity share of 12 each \nBasic (in l) 15",
+      "Depreciation and amortization expense 2,136 2,005 \nInterest income (778) (779) \nProvision for doubtful debts / bad debts written off (net) 87 36 \nIncome on investments carried at fair value through profit and loss (77) (96) \nProfit on sale of investments carried at fair value through other comprehensive income (2) -\nInterest expense 218 150 \nProfit on sale of property, plant and equipment (net) - (6) \nShare based payments to employees 192 98 \nDivestment in subsidiaries - (574) \nOther non-cash char2:es /net) 38 /35 \n12,705 12,193 \nNet change in \nTrade receivables 672 1,188 \nInventories 2 27 \nOther financial assets and other assets (119) (386) \nTrade payables 137 (497) \nOther financial liabilities, contract liabilities, provisions and other liabilities (1,759) (1,109) \nCash generated from operations 11,638 11,416 \nIncome taxes paid (net of refunds) (2,030' (2,067] \nNet cash flow from ooeratine; activities /Al 9,608 9,349 \nB",
+      "Cash flows from financing activities \nRepayment of long term borrowings (30) (48) \nProceeds from short term borrowings 129 172 \nRepayment of short term borrowings (131) (172) \nPayments for deferred and contingent consideration on business acquisitions (1) (50) \nAcquisition of treasury shares (711) (405) \nDividend paid (8,126) (8,120) \nInterest paid (21) (27) \nPavment of lease liabilities includin2: interest (803' (6771 \nNet cash flow used in financine; activities ia 19694) 19-1~71 \nNet increase/ (decrease) in cash and cash equivalents (A+B+q 701 (236) \nEffect of exchange differences on cash and cash equivalents held in foreign currency 542 185 \nCash and cash equivalents at the beginning of the period / year 8,245 9,441 \nCash and cash eouivalents at the end of the neriod / vear 94AA 9"
+    ],
+    "method": "hybrid",
+    "polarity": -0.05,
+    "finbert_sentiment": "Neutral",
+    "keyword_sentiment": "Neutral",
+    "models_agree": true
+  },
+  "prediction_details": {
+    "prediction": "HOLD",
+    "confidence": 72,
+    "reasons": [
+      "ML Prediction: HOLD (100% confidence)",
+      "Rule-based: NOT HOLD (64% confidence)",
+      "\u26a0 Models disagree - using ML prediction",
+      "Good fundamentals (Score: 60/100)",
+      "Technical signal: Strong Buy"
+    ],
+    "action_color": "yellow",
+    "recommendation": "Moderate HOLD signal. Consider holding position. Note: ML and traditional analysis show different signals.",
+    "breakdown": {
+      "fundamental_score": 60,
+      "technical_score": 100,
+      "sentiment_score": 88,
+      "overall_grade": "BBB - Average",
+      "ml_confidence": 100,
+      "predictions_agree": false
+    },
+    "prediction_method": "hybrid"
+  }
+}
